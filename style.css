@@ -1,0 +1,121 @@
+* {
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  body {
+    font-family: Arial, sans-serif;
+    line-height: 1.5;
+    color: silver;
+  }
+
+  /* STYLING THE NAV BAR */
+  .navbar {
+    display: flex; /* places logo and links side by side */
+    justify-content: space-between; /* pushes them to opposite ends */
+    align-items: center;
+    padding: 1rem 2rem;
+    background-color:black;
+    color:beige;
+  }
+
+  .nav-links {
+    display: flex; /* makes the menu items show in a row */
+    list-style: none; /* removes bullet points */
+    gap: 1.5rem; /* to add space between links */
+  }
+
+  .nav-links a {
+    color:maroon;
+    text-decoration: none;
+  }
+
+  /* STYLES FOR THE HERO SECTION */
+  .hero {
+    text-align: center;
+    padding: 4rem 1rem;
+    background-color: black;
+  }
+
+  .hero h1 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+  }
+
+  .hero-btn {
+    margin-top: 1.5rem;
+    padding: 0.75rem 1.5rem;
+    border: none;
+    background-color: burlywood;
+    color: #fff;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+
+  /* SECTION 1: CARDS (CSS GRID)*/
+  .cards-section {
+    padding: 3rem 2rem;
+    text-align: center;
+  }
+
+  .cards-grid {
+    display: grid;
+    /* auto-fit + minmax = grid creates as many columns as fit, min 200px each */
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1.5rem;
+    margin-top: 2rem;
+  }
+
+  .card {
+    background-color: black;
+    padding: 2rem 1rem;
+    border-radius: 8px;
+  }
+
+  /*  SECTION 2: FEATURES (FLEXBOX) */
+  .features-section {
+    padding: 3rem 2rem;
+    text-align: center;
+    background-color: black;
+  }
+
+  .features-flex {
+    display: flex;
+    flex-wrap: wrap; /* will make the items drop to the next line on small screens */
+    justify-content: center;
+    gap: 1.5rem;
+    margin-top: 2rem;
+  }
+
+  .feature {
+    background-color:beige;
+    padding: 1.5rem 2rem;
+    border-radius: 8px;
+    flex: 1 1 150px; /* grow, shrink, base width - helps responsiveness */
+  }
+
+  /*  FOOTER*/
+  .footer {
+    text-align: center;
+    padding: 1.5rem;
+    background-color: #222;
+    color: #fff;
+  }
+
+  /* STYLES FOR SMALL SCREENS */
+  /* When screen width is 600px or less, stack the navbar links */
+  @media (max-width: 600px) {
+    .navbar {
+      flex-direction: column; /* makes the logo and links show vertically */
+      gap: 1rem;
+    }
+
+    .nav-links {
+      flex-direction: column;
+      text-align: center;
+      gap: 0.75rem;
+    }
+  }
+}
